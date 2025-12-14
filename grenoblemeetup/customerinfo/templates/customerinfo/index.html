@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CustomerInfo</title>
+</head>
+<body>
+<ul>
+    {% for user in user_list %}
+    <li> {{ user.first_name }} {{ user.last_name }} {{ user.birth_date }} {{ user.email }}
+            {{ user.birth_date }} {{ user.children }} {{ user.ssn }}
+            {{ user.father_ugly }} {{ user.mother_ugly }}
+    </li>
+    {% endfor %}
+</ul>
+<p>hello world</p>
+</body>
+</html>
